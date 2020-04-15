@@ -2,6 +2,12 @@
 # May 2017 - PRESENT
 
 ## Projects:
+* Developed Niki Website(React and NextJS).
+* Developed WebApp and SDK(React). 
+* Worked on Support App(React).
+* Created Grocery, Bus and Deals App(standalone with normal javascript).
+* Created online earning from home platform(React).
+* Worked on the backend, making api with Java Spring Boot in microservice architecture. 
 * Developed Niki IOS app and SDK from scratch. 
 * Link to app: [https://itunes.apple.com/in/app/niki-utility-bills-bus-cabs/id1269552492?mt=8](https://itunes.apple.com/in/app/niki-utility-bills-bus-cabs/id1269552492?mt=8)
 * Developed Niki WebSDK, website, vendor and support dashboards - 
